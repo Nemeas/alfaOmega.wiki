@@ -1,5 +1,7 @@
 ##Status
 
+>**16.08.2016** - Trying to add caching and only call the API when necessary, but it looks like the servers are down? (The remote server returned an error: (503) Service Unavailable.). Also cannot access https://www.vegvesen.no/nvdb/api. I'll wait till tomorrow before I do anything else.. Committing my code for the evening.
+
 >**16.08.2016** - So... Testing the app made me realize that this ain't exactly going to work as well as I hoped.. I need to add some caching to begin with, testing to see each time the gps gets a new location if the location is still within the same object's geometry (linestring). Only when the gps location is outside the linestring the app should do a call to get a new object.
 
 >**13.08.2016** - It looks like I'm getting the correct data based on setting the gps on my android emulator to different spots around where I live where I know what speedlimit it is. Need to take it out for a spin to see if it updates correctly.
