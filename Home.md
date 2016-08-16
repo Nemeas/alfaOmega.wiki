@@ -1,0 +1,14 @@
+##Status
+
+>**16.08.2016** - So... Testing the app made me realize that this ain't exactly going to work as well as I hoped.. I need to add some caching to begin with, testing to see each time the gps gets a new location if the location is still within the same object's geometry (linestring). Only when the gps location is outside the linestring the app should do a call to get a new object.
+
+>**13.08.2016** - It looks like I'm getting the correct data based on setting the gps on my android emulator to different spots around where I live where I know what speedlimit it is. Need to take it out for a spin to see if it updates correctly.
+
+>**12.08.2016** - Currently working on a poc to see if this is even possible. Having a question going on Stackoverflow: http://stackoverflow.com/questions/38906684/api-request-fails-in-application-but-works-in-browser
+
+##The way ahead
+
+1. Add Caching of objects and checking the linestring to retrieve the speed-limit.(?)
+2. Display the users speed next to the speedlimit and set a red background for when the user is driving faster than the speedlimit.
+3. Not only set the background red, but also display how much it will cost to be caught driving over the speed limit.
+4. Add other signs like (are you driving on a priority road or do you have to yield for other cars? elk-sign? etc.).
