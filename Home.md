@@ -1,4 +1,5 @@
 ##Status
+>**18.08.2016** - I have just pushed an update containing some cacheing, and can see from the output that this is a more stress-friendly approach to the REST Api. That said, I still think I need to re-think how I choose what object to use from the list i get using the road-reference...
 
 >**16.08.2016** - Trying to add caching and only call the API when necessary, but it looks like the servers are down? (The remote server returned an error: (503) Service Unavailable.). Also cannot access https://www.vegvesen.no/nvdb/api. I'll wait till tomorrow before I do anything else.. Committing my code for the evening.
 
@@ -10,7 +11,7 @@
 
 ##The way ahead
 
-1. Add Caching of objects and checking the linestring to retrieve the speed-limit.(?)
+1. Testing out the new cacheing and controlling that the data is correct.
 2. Display the users speed next to the speedlimit and set a red background for when the user is driving faster than the speedlimit.
 3. Not only set the background red, but also display how much it will cost to be caught driving over the speed limit.
 4. Add other signs like (are you driving on a priority road or do you have to yield for other cars? elk-sign? etc.).
