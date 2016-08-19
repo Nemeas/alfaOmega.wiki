@@ -1,4 +1,6 @@
 ##Status
+>**20.08.2016** - Things are looking better. After a drive (where I was the passenger) I got to see the app in action, and it worked (more or less..). I figured out I needed to push the "keep the screen on"-todo a bit higher, even just to test the app, so that's implemented now. Also changed the way the app actually filters the results (although it kind of looks like the results from the API have improved!). Next up is creating a log-file (for when I do the in-field testing).
+
 >**18.08.2016** - I have just pushed an update containing some cacheing, and can see from the output that this is a more stress-friendly approach to the REST Api. That said, I still think I need to re-think how I choose what object to use from the list i get using the road-reference...
 
 >**16.08.2016** - Trying to add caching and only call the API when necessary, but it looks like the servers are down? (The remote server returned an error: (503) Service Unavailable.). Also cannot access https://www.vegvesen.no/nvdb/api. I'll wait till tomorrow before I do anything else.. Committing my code for the evening.
